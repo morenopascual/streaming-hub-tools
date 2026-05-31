@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Streaming Hub — Herramientas</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f3f2f1;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .card {
+      background: #fff;
+      border-radius: 4px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.10);
+      padding: 48px 48px 40px;
+      max-width: 420px;
+      width: 100%;
+      margin: 24px;
+      text-align: center;
+    }
+    .logo-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 32px;
+    }
+    .logo-icon {
+      width: 36px; height: 36px;
+      background: #e05500;
+      border-radius: 4px;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 900; font-size: 18px; color: #fff;
+      flex-shrink: 0;
+    }
+    .logo-text {
+      font-size: 15px; font-weight: 700; color: #1a1a1a; line-height: 1.2;
+      text-align: left;
+    }
+    .logo-text span { display: block; color: #e05500; }
+    h1 {
+      font-size: 13px; font-weight: 600; text-transform: uppercase;
+      letter-spacing: 1px; color: #a19f9d; margin: 0 0 28px 0;
+    }
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 14px 20px;
+      border-radius: 3px;
+      font-size: 14px;
+      font-weight: 600;
+      font-family: inherit;
+      text-decoration: none;
+      margin-bottom: 14px;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .btn-primary {
+      background: #e05500;
+      color: #fff;
+      border: 2px solid #e05500;
+    }
+    .btn-primary:hover { background: #c84400; border-color: #c84400; }
+    .btn-secondary {
+      background: #fff;
+      color: #201f1e;
+      border: 2px solid #d0ccc7;
+    }
+    .btn-secondary:hover { border-color: #a19f9d; }
+    .btn-label { display: block; font-size: 11px; font-weight: 400; opacity: 0.75; margin-top: 3px; }
+    .footer {
+      font-size: 11px; color: #c8c6c4; margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo-row">
+      <div class="logo-icon">S</div>
+      <div class="logo-text">STREAMING<span>HUB</span></div>
+    </div>
+    <h1>Herramientas</h1>
+    <a href="https://streaming-hub-weekly.vercel.app" target="_blank" class="btn btn-primary">
+      Newsletter semanal
+      <span class="btn-label">Editor · Streaming Hub Weekly</span>
+    </a>
+    <a href="https://morenopascual.github.io/streaming-digest/" target="_blank" class="btn btn-secondary">
+      Streaming Digest
+      <span class="btn-label">Archivo de noticias</span>
+    </a>
+    <a href="https://atresmedia.sharepoint.com/sites/StreamingHub?spStartSource=spappbar" target="_blank" class="btn btn-secondary">
+      SharePoint
+      <span class="btn-label">Sitio del Streaming Hub</span>
+    </a>
+    <div class="footer">Atresmedia · Distribución interna</div>
+  </div>
+</body>
+</html>
